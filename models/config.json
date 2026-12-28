@@ -1,0 +1,107 @@
+{
+  "engine": "Keras 3.15.1 (PyTorch backend)",
+  "dataset_mode": "multidomain_63k",
+  "ecommerce_weight": 0.25,
+  "max_words": 25000,
+  "tfidf_features": 40000,
+  "tfidf_c": 2.0,
+  "max_len": 100,
+  "embedding_dim": 64,
+  "lstm_units": 64,
+  "length_boundaries": {
+    "short_max": 11,
+    "medium_max": 22
+  },
+  "baseline_metrics": {
+    "accuracy": 0.953,
+    "precision": 0.9259259259259259,
+    "recall": 0.9945750452079566,
+    "f1": 0.9590235396687009
+  },
+  "baseline_train_accuracy": 0.949031746031746,
+  "lstm_metrics": {
+    "accuracy": 0.945,
+    "precision": 0.9191919191919192,
+    "recall": 0.9873417721518988,
+    "f1": 0.9520488230165649
+  },
+  "fit_diagnostics": {
+    "best_epoch": 2,
+    "epochs_run": 4,
+    "train_acc": 0.9038487672805786,
+    "val_acc": 0.8591428399085999,
+    "train_loss": 0.2521398365497589,
+    "val_loss": 0.3554062843322754,
+    "acc_gap_pp": 4.47,
+    "previous_acc_gap_pp": 12.21,
+    "previous_val_loss": 0.4298
+  },
+  "ecommerce_test_metrics": {
+    "baseline": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "lstm": {
+      "accuracy": 0.998,
+      "precision": 0.998997995991984,
+      "recall": 0.997,
+      "f1": 0.997997997997998
+    }
+  },
+  "polarity_test_metrics": {
+    "baseline": {
+      "accuracy": 0.88,
+      "precision": 0.8718199608610567,
+      "recall": 0.891,
+      "f1": 0.8813056379821959
+    },
+    "lstm": {
+      "accuracy": 0.861,
+      "precision": 0.8477842003853564,
+      "recall": 0.88,
+      "f1": 0.8635917566241413
+    }
+  },
+  "stress_suite": {
+    "total": 70,
+    "lstm_correct": 60,
+    "baseline_correct": 60
+  },
+  "length_experiment": [
+    {
+      "Length Group": "Short",
+      "Word Count Range": "<= 11",
+      "Sample Count": 326,
+      "Percentage of Test": "32.6%",
+      "Positive Label Ratio": "57.7%",
+      "LSTM Accuracy": "0.9264 (92.64%)",
+      "Baseline Accuracy": "0.9479 (94.79%)",
+      "lstm_acc_raw": 0.9263803680981595,
+      "base_acc_raw": 0.9478527607361963
+    },
+    {
+      "Length Group": "Medium",
+      "Word Count Range": "12 - 22",
+      "Sample Count": 367,
+      "Percentage of Test": "36.7%",
+      "Positive Label Ratio": "56.9%",
+      "LSTM Accuracy": "0.9591 (95.91%)",
+      "Baseline Accuracy": "0.9564 (95.64%)",
+      "lstm_acc_raw": 0.9591280653950953,
+      "base_acc_raw": 0.9564032697547684
+    },
+    {
+      "Length Group": "Long",
+      "Word Count Range": ">= 23",
+      "Sample Count": 307,
+      "Percentage of Test": "30.7%",
+      "Positive Label Ratio": "50.8%",
+      "LSTM Accuracy": "0.9479 (94.79%)",
+      "Baseline Accuracy": "0.9544 (95.44%)",
+      "lstm_acc_raw": 0.9478827361563518,
+      "base_acc_raw": 0.9543973941368078
+    }
+  ]
+}

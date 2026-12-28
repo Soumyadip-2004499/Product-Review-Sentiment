@@ -1,0 +1,22 @@
+# Python caches & notebooks
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Frontend dependencies (keep frontend/dist/ so api.py works right after cloning)
+frontend/node_modules/
+
+# Large pretrained Hugging Face weights (>100 MB GitHub file size limit)
+# models/pretrained/deberta-v3-anli/pytorch_model.bin is 351.84 MB
+models/pretrained/
+
+# OS files
+Thumbs.db
+.DS_Store
